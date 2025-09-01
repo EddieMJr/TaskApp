@@ -1,0 +1,23 @@
+{
+  "name": "taskapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EddieMJr/TaskApp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/EddieMJr/TaskApp/issues"
+  },
+  "homepage": "https://github.com/EddieMJr/TaskApp#readme",
+  "dependencies": {
+    "mongodb": "^6.19.0"
+  }
+}
